@@ -1,0 +1,4 @@
+bin/
+*.class
+detected_faces.jpg
+.vscode/
